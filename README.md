@@ -1,0 +1,2 @@
+# Stock-Market-Course-for-Beginners-Step-by-Step-Learning
+Trading education for intraday trading is essential for anyone joining a Stock Market Course for Beginners because it helps new traders understand how to make smart decisions within the same trading day without relying on guesswork. This step-by-step learning approach focuses on core concepts such as market timing, price action, basic technical 
